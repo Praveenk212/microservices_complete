@@ -1,0 +1,134 @@
+### Complete Microservices API Testing Guide
+### This file contains a complete workflow to test all microservices
+
+################################################################################
+### STEP 1: Verify Discovery Server is Running
+################################################################################
+
+### 1.1 Check Eureka Dashboard (Open in browser: {{discoveryServer}})
+GET {{discoveryServer}}/eureka/apps
+Accept: application/json
+
+################################################################################
+### STEP 2: Product Service - Create Products
+################################################################################
+
+### 2.1 Create iPhone 13
+POST {{apiGateway}}/api/product
+Content-Type: application/json
+
+{
+  "name": "iPhone 13",
+  "description": "Apple iPhone 13 with A15 Bionic chip",
+  "price": "1200.00"
+}
+
+### 2.2 Create iPhone 13 Red
+POST {{apiGateway}}/api/product
+Content-Type: application/json
+
+{
+  "name": "iPhone 13 Red",
+  "description": "Apple iPhone 13 in Red color",
+  "price": "1200.00"
+}
+
+### 2.3 Create Samsung Galaxy S21
+POST {{apiGateway}}/api/product
+Content-Type: application/json
+
+{
+  "name": "Samsung Galaxy S21",
+  "description": "Samsung flagship phone",
+  "price": "999.99"
+}
+
+### 2.4 Get all products
+GET {{apiGateway}}/api/product
+Accept: application/json
+
+################################################################################
+### STEP 3: Inventory Service - Check Stock
+################################################################################
+
+### 3.1 Note: Inventory service is NOT configured in API Gateway yet
+### You need to either:
+### 1. Add route to api-gateway application.properties, OR
+### 2. Find dynamic port from Eureka dashboard at {{discoveryServer}}
+
+### Example (once configured):
+# GET {{apiGateway}}/api/inventory?skuCode=iphone_13
+# Accept: application/json
+
+### 3.2 Check multiple products inventory (once configured)
+# GET {{apiGateway}}/api/inventory?skuCode=iphone_13&skuCode=iphone_13_red&skuCode=samsung_galaxy_s21
+# Accept: application/json
+
+################################################################################
+### STEP 4: Order Service - Place Orders
+################################################################################
+
+### 4.1 Place order for single item
+POST {{apiGateway}}/api/order
+Content-Type: application/json
+
+{
+  "orderLineListDto": [
+    {
+      "skuCode": "iphone_13",
+      "price": "1200.00",
+      "quantity": 1
+    }
+  ]
+}
+
+### 4.2 Place order for multiple items
+POST {{apiGateway}}/api/order
+Content-Type: application/json
+
+{
+  "orderLineListDto": [
+    {
+      "skuCode": "iphone_13",
+      "price": "1200.00",
+      "quantity": 2
+    },
+    {
+      "skuCode": "iphone_13_red",
+      "price": "1200.00",
+      "quantity": 1
+    },
+    {
+      "skuCode": "samsung_galaxy_s21",
+      "price": "999.99",
+      "quantity": 1
+    }
+  ]
+}
+
+################################################################################
+### STEP 5: Verify in Database
+################################################################################
+### Use phpMyAdmin at {{phpMyAdmin}}
+### Username: admin
+### Password: admin123
+###
+### Check these databases:
+### - product-service (MongoDB at {{mongodb}})
+### - order_service (MySQL at {{mysql}})
+### - inventory_service (MySQL at {{mysql}})
+
+################################################################################
+### Service Ports Summary (Local Environment)
+################################################################################
+### API Gateway: {{apiGateway}} (port 8080)
+### Discovery Server (Eureka): {{discoveryServer}} (port 8761)
+### Order Service: {{orderService}} (port 8081 - conflicts with phpMyAdmin!)
+### Product Service: Dynamic port 0 (check Eureka)
+### Inventory Service: Dynamic port 0 (check Eureka)
+### phpMyAdmin: {{phpMyAdmin}} (port 8081)
+### MySQL: {{mysql}} (port 3306)
+### MongoDB: {{mongodb}} (port 27017)
+
+###
+

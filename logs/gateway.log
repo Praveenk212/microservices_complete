@@ -1,0 +1,132 @@
+> Task :api-gateway:compileJava UP-TO-DATE
+> Task :api-gateway:processResources
+> Task :api-gateway:classes
+> Task :api-gateway:bootRunMainClassName
+
+> Task :api-gateway:bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.18)
+
+2025-12-27 14:56:24.185  INFO 79016 --- [           main] com.backenddemo.ApiGatewayApplication    : Starting ApiGatewayApplication using Java 11.0.26 on AMACVYH7H7CHY with PID 79016 (/Users/a3069001/Downloads/microservices/api-gateway/build/classes/java/main started by a3069001 in /Users/a3069001/Downloads/microservices/api-gateway)
+2025-12-27 14:56:24.186  INFO 79016 --- [           main] com.backenddemo.ApiGatewayApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-12-27 14:56:24.339 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayReactiveLoadBalancerClientAutoConfiguration#gatewayLoadBalancerClientFilter matched
+2025-12-27 14:56:24.340 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayReactiveLoadBalancerClientAutoConfiguration#loadBalancerServiceInstanceCookieFilter matched
+2025-12-27 14:56:24.344 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration$NettyConfiguration#routingFilter matched
+2025-12-27 14:56:24.344 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration$NettyConfiguration#nettyWriteResponseFilter matched
+2025-12-27 14:56:24.344 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration$NettyConfiguration#reactorNettyWebSocketClient matched
+2025-12-27 14:56:24.344 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration$NettyConfiguration#reactorNettyRequestUpgradeStrategy matched
+2025-12-27 14:56:24.352 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#adaptCachedBodyGlobalFilter matched
+2025-12-27 14:56:24.352 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#removeCachedBodyFilter matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#routeToRequestUrlFilter matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#forwardRoutingFilter matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#forwardPathFilter matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#webSocketService matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledGlobalFilter        : Condition OnEnabledGlobalFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#websocketRoutingFilter matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#weightCalculatorWebFilter matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#afterRoutePredicateFactory matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#beforeRoutePredicateFactory matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#betweenRoutePredicateFactory matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#cookieRoutePredicateFactory matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#headerRoutePredicateFactory matched
+2025-12-27 14:56:24.353 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#hostRoutePredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#methodRoutePredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#pathRoutePredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#queryRoutePredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#readBodyPredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#remoteAddrRoutePredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#xForwardedRemoteAddrRoutePredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#weightRoutePredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.c.OnEnabledPredicate           : Condition OnEnabledPredicate on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#cloudFoundryRouteServiceRoutePredicateFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#addRequestHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.354 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#mapRequestHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#addRequestParameterGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#addResponseHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#modifyRequestBodyGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#dedupeResponseHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#modifyResponseBodyGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#cacheRequestBodyGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#prefixPathGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#preserveHostHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#redirectToGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#removeRequestHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.355 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#removeRequestParameterGatewayFilterFactory matched
+2025-12-27 14:56:24.356 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#removeResponseHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.358 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#rewritePathGatewayFilterFactory matched
+2025-12-27 14:56:24.358 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#retryGatewayFilterFactory matched
+2025-12-27 14:56:24.358 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#setPathGatewayFilterFactory matched
+2025-12-27 14:56:24.358 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#secureHeadersGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#setRequestHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#setRequestHostHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#setResponseHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#rewriteResponseHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#rewriteLocationResponseHeaderGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#setStatusGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#saveSessionGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#stripPrefixGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#requestHeaderToRequestUriGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#requestSizeGatewayFilterFactory matched
+2025-12-27 14:56:24.359 TRACE 79016 --- [           main] o.s.c.g.c.conditional.OnEnabledFilter    : Condition OnEnabledFilter on org.springframework.cloud.gateway.config.GatewayAutoConfiguration#requestHeaderSizeGatewayFilterFactory matched
+2025-12-27 14:56:24.424  INFO 79016 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=e465e06d-eb78-37dc-9e0d-3898adcd06a5
+2025-12-27 14:56:24.446  INFO 79016 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-12-27 14:56:24.447  INFO 79016 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-12-27 14:56:24.448  INFO 79016 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-12-27 14:56:24.609 DEBUG 79016 --- [           main] o.s.c.gateway.config.GatewayProperties   : Routes supplied from Gateway Properties: [RouteDefinition{id='product-services', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/api/product}}], filters=[], uri=lb://product-services, order=0, metadata={}}, RouteDefinition{id='order-service', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/api/order}}], filters=[], uri=lb://order-service, order=0, metadata={}}]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2025-12-27 14:56:24.643  INFO 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2025-12-27 14:56:24.705  INFO 79016 --- [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-12-27 14:56:24.736  WARN 79016 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-12-27 14:56:24.744  INFO 79016 --- [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-12-27 14:56:24.772  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-12-27 14:56:24.773  INFO 79016 --- [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-27 14:56:24.779  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-12-27 14:56:24.779  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-12-27 14:56:24.779  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-12-27 14:56:24.779  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-12-27 14:56:24.779  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-12-27 14:56:24.779  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-12-27 14:56:24.779  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-12-27 14:56:24.885  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-12-27 14:56:24.886  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-12-27 14:56:24.887  INFO 79016 --- [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-12-27 14:56:24.888  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1766827584888 with initial instances count: 1
+2025-12-27 14:56:24.889  INFO 79016 --- [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application API-GATEWAY with eureka with status UP
+2025-12-27 14:56:24.889  INFO 79016 --- [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1766827584889, current=UP, previous=STARTING]
+2025-12-27 14:56:24.889  INFO 79016 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/192.168.1.12:api-gateway:8080: registering service...
+2025-12-27 14:56:24.899 DEBUG 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition product-services applying {_genkey_0=/api/product} to Path
+2025-12-27 14:56:24.902  INFO 79016 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/192.168.1.12:api-gateway:8080 - registration status: 204
+2025-12-27 14:56:24.907 DEBUG 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: product-services
+2025-12-27 14:56:24.907 DEBUG 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition order-service applying {_genkey_0=/api/order} to Path
+2025-12-27 14:56:24.907 DEBUG 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: order-service
+2025-12-27 14:56:24.941  INFO 79016 --- [           main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+2025-12-27 14:56:24.942  INFO 79016 --- [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8080
+2025-12-27 14:56:24.950 DEBUG 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition product-services applying {_genkey_0=/api/product} to Path
+2025-12-27 14:56:24.951 DEBUG 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: product-services
+2025-12-27 14:56:24.951 DEBUG 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition order-service applying {_genkey_0=/api/order} to Path
+2025-12-27 14:56:24.951 DEBUG 79016 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: order-service
+2025-12-27 14:56:24.953  INFO 79016 --- [           main] com.backenddemo.ApiGatewayApplication    : Started ApiGatewayApplication in 0.924 seconds (JVM running for 1.069)
+2025-12-27 14:56:26.711 TRACE 79016 --- [ctor-http-nio-2] o.s.c.g.f.WeightCalculatorWebFilter      : Weights attr: {}
+2025-12-27 14:56:26.718 TRACE 79016 --- [ctor-http-nio-2] o.s.c.g.h.p.PathRoutePredicateFactory    : Pattern "[/api/product]" does not match against value "/"
+2025-12-27 14:56:26.718 TRACE 79016 --- [ctor-http-nio-2] o.s.c.g.h.p.PathRoutePredicateFactory    : Pattern "[/api/order]" does not match against value "/"
+2025-12-27 14:56:26.718 TRACE 79016 --- [ctor-http-nio-2] o.s.c.g.h.RoutePredicateHandlerMapping   : No RouteDefinition found for [Exchange: GET http://localhost:8080/]
+2025-12-27 14:56:54.901 DEBUG 79016 --- [freshExecutor-0] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition product-services applying {_genkey_0=/api/product} to Path
+2025-12-27 14:56:54.903 DEBUG 79016 --- [freshExecutor-0] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: product-services
+2025-12-27 14:56:54.903 DEBUG 79016 --- [freshExecutor-0] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition order-service applying {_genkey_0=/api/order} to Path
+2025-12-27 14:56:54.903 DEBUG 79016 --- [freshExecutor-0] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: order-service

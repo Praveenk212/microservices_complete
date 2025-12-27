@@ -1,0 +1,98 @@
+### Order Service Endpoints
+### Via API Gateway: {{apiGateway}}/api/order
+### Direct: {{orderService}}/api/order
+### Note: Direct access on port 8081 conflicts with phpMyAdmin in local environment
+
+### 1. Place an order with single item (via API Gateway - Recommended)
+POST {{apiGateway}}/api/order
+Content-Type: application/json
+
+{
+  "orderLineListDto": [
+    {
+      "skuCode": "iPhone_13",
+      "price": 1200.00,
+      "quantity": 1
+    }
+  ]
+}
+
+### 2. Place an order with multiple items (via API Gateway)
+POST {{apiGateway}}/api/order
+Content-Type: application/json
+
+{
+  "orderLineListDto": [
+    {
+      "skuCode": "iphone_13",
+      "price": 1200.00,
+      "quantity": 2
+    },
+    {
+      "skuCode": "iphone_13_red",
+      "price": 1200.00,
+      "quantity": 1
+    }
+  ]
+}
+
+### 3. Place order with Samsung phone (via API Gateway)
+POST {{apiGateway}}/api/order
+Content-Type: application/json
+
+{
+  "orderLineListDto": [
+    {
+      "skuCode": "samsung_galaxy_s21",
+      "price": 999.99,
+      "quantity": 1
+    }
+  ]
+}
+
+### 4. Place large order (via API Gateway)
+POST {{apiGateway}}/api/order
+Content-Type: application/json
+
+{
+  "orderLineListDto": [
+    {
+      "skuCode": "iphone_13",
+      "price": 1200.00,
+      "quantity": 5
+    },
+    {
+      "skuCode": "iphone_13_red",
+      "price": 1200.00,
+      "quantity": 3
+    },
+    {
+      "skuCode": "samsung_galaxy_s21",
+      "price": 999.99,
+      "quantity": 2
+    }
+  ]
+}
+
+### 5. Place order - Direct to Order Service (use only if needed)
+POST {{orderService}}/api/order
+Content-Type: application/json
+
+{
+  "orderLineListDto": [
+    {
+      "skuCode": "iphone_13",
+      "price": 1200.00,
+      "quantity": 1
+    }
+  ]
+}
+
+###
+
+### Test if API Gateway is responding at all
+GET http://localhost:8080/actuator/health
+
+### Test the route (should get routed, even if Order Service returns error)
+GET http://localhost:8080/api/order
+

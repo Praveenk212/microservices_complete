@@ -1,0 +1,40 @@
+### Product Service Endpoints
+### Via API Gateway: {{apiGateway}}/api/product
+### Direct: {{productService}}/api/product (Dynamic port 0 - check Eureka)
+
+### 1. Create a new product
+POST {{apiGateway}}/api/product
+Content-Type: application/json
+
+{
+  "name": "iPhone 13",
+  "description": "Apple iPhone 13 with A15 Bionic chip",
+  "price": "1200.00"
+}
+
+### 2. Create another product
+POST {{apiGateway}}/api/product
+Content-Type: application/json
+
+{
+  "name": "iPhone 13 Red",
+  "description": "Apple iPhone 13 in Red color",
+  "price": "1200.00"
+}
+
+### 3. Create Samsung product
+POST {{apiGateway}}/api/product
+Content-Type: application/json
+
+{
+  "name": "Samsung Galaxy S21",
+  "description": "Samsung flagship phone with excellent camera",
+  "price": "999.99"
+}
+
+### 4. Get all products
+GET {{apiGateway}}/api/product
+Accept: application/json
+
+###
+

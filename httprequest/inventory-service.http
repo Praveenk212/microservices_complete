@@ -1,0 +1,30 @@
+### Inventory Service Endpoints
+### Via API Gateway: NOT CONFIGURED YET (add route in api-gateway application.properties)
+### Direct: {{inventoryService}}/api/inventory (Dynamic port 0 - check Eureka)
+### Note: Inventory service route needs to be added to API Gateway configuration
+
+### 1. Check inventory for single SKU (Direct - Need actual port from Eureka)
+GET {{inventoryService}}/api/inventory?skuCode=iphone_13
+Accept: application/json
+
+### 2. Check inventory for multiple SKUs (Direct - Need actual port from Eureka)
+# GET {{inventoryService}}/api/inventory?skuCode=iphone_13&skuCode=iphone_13_red
+# Accept: application/json
+
+### 3. Check inventory for all products (Direct - Need actual port from Eureka)
+# GET {{inventoryService}}/api/inventory?skuCode=iphone_13&skuCode=iphone_13_red&skuCode=samsung_galaxy_s21
+# Accept: application/json
+
+### 4. Check Samsung inventory (Direct - Need actual port from Eureka)
+# GET {{inventoryService}}/api/inventory?skuCode=samsung_galaxy_s21
+# Accept: application/json
+
+### Note: To use inventory service, either:
+### 1. Add this route to api-gateway/src/main/resources/application.properties:
+###    spring.cloud.gateway.routes[2].id=inventory-service
+###    spring.cloud.gateway.routes[2].uri=lb://inventoryservice
+###    spring.cloud.gateway.routes[2].predicates[0]=Path=/api/inventory
+### 2. Or find the actual dynamic port from Eureka dashboard at {{discoveryServer}}
+
+###
+

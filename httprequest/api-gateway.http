@@ -1,0 +1,47 @@
+### API Gateway Endpoints
+### Base URL: {{apiGateway}}
+### The API Gateway routes requests to microservices based on path
+
+### Configured Routes:
+### - /api/product -> product-services
+### - /api/order -> order-service
+### Note: inventory-service is NOT yet configured in API Gateway
+
+### 1. Health check (if actuator is enabled)
+GET {{apiGateway}}/actuator/health
+Accept: application/json
+
+### 2. Get gateway routes (if actuator is enabled)
+GET {{apiGateway}}/actuator/gateway/routes
+Accept: application/json
+
+### 3. Product Service via Gateway - Get all products
+GET {{apiGateway}}/api/product
+Accept: application/json
+
+### 4. Product Service via Gateway - Create product
+POST {{apiGateway}}/api/product
+Content-Type: application/json
+
+{
+  "name": "Test Product via Gateway",
+  "description": "Testing API Gateway routing",
+  "price": "799.99"
+}
+
+### 5. Order Service via Gateway - Place order
+POST {{apiGateway}}/api/order
+Content-Type: application/json
+
+{
+  "orderLineListDto": [
+    {
+      "skuCode": "iphone_13",
+      "price": "1200.00",
+      "quantity": 1
+    }
+  ]
+}
+
+###
+

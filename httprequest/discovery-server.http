@@ -1,0 +1,29 @@
+### Discovery Server (Eureka) Endpoints
+### Base URL: {{discoveryServer}}
+
+### 1. Access Eureka Dashboard (Open in Browser)
+# URL: {{discoveryServer}}
+# This is a web UI - open it in your browser to see all registered services
+
+### 2. Get all registered applications (JSON)
+GET {{discoveryServer}}/eureka/apps
+Accept: application/json
+
+### 3. Get specific application info - Product Service
+GET {{discoveryServer}}/eureka/apps/product-services
+Accept: application/json
+
+### 4. Get specific application info - Order Service
+GET {{discoveryServer}}/eureka/apps/order-service
+Accept: application/json
+
+### 5. Get specific application info - Inventory Service
+GET {{discoveryServer}}/eureka/apps/inventoryservice
+Accept: application/json
+
+### 6. Get specific application info - API Gateway
+GET {{discoveryServer}}/eureka/apps/api-gateway
+Accept: application/json
+
+###
+

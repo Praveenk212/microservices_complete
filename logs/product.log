@@ -1,0 +1,80 @@
+Starting a Gradle Daemon, 1 busy Daemon could not be reused, use --status for details
+> Task :product_service:compileJava UP-TO-DATE
+> Task :product_service:processResources UP-TO-DATE
+> Task :product_service:classes UP-TO-DATE
+> Task :product_service:bootRunMainClassName
+
+> Task :product_service:bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.18)
+
+2025-12-27 14:55:44.786  INFO 78902 --- [           main] c.b.p.ProductServicesApplication         : Starting ProductServicesApplication using Java 11.0.26 on AMACVYH7H7CHY with PID 78902 (/Users/a3069001/Downloads/microservices/product_service/build/classes/java/main started by a3069001 in /Users/a3069001/Downloads/microservices/product_service)
+2025-12-27 14:55:44.786  INFO 78902 --- [           main] c.b.p.ProductServicesApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-12-27 14:55:44.971  INFO 78902 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2025-12-27 14:55:44.988  INFO 78902 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 1 MongoDB repository interfaces.
+2025-12-27 14:55:45.047  INFO 78902 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f39b720a-6cfd-39d2-848f-5e1f546d957d
+2025-12-27 14:55:45.131  INFO 78902 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 0 (http)
+2025-12-27 14:55:45.134  INFO 78902 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-27 14:55:45.134  INFO 78902 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-12-27 14:55:45.174  INFO 78902 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-27 14:55:45.174  INFO 78902 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 375 ms
+2025-12-27 14:55:45.222  INFO 78902 --- [           main] org.mongodb.driver.client                : MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync|spring-boot", "version": "4.6.1"}, "os": {"type": "Darwin", "name": "Mac OS X", "architecture": "aarch64", "version": "26.1"}, "platform": "Java/Homebrew/11.0.26+0"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=null, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=null, streamFactoryFactory=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.Jep395RecordCodecProvider@26837057]}, clusterSettings={hosts=[localhost:27017], srvServiceName=mongodb, mode=SINGLE, requiredClusterType=UNKNOWN, requiredReplicaSetName='null', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='30000 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, sendBufferSize=0}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, sendBufferSize=0}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=false, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, contextProvider=null}
+2025-12-27 14:55:45.248  WARN 78902 --- [           main] o.s.data.convert.CustomConversions       : Registering converter from class java.time.LocalDateTime to class org.joda.time.LocalDateTime as reading converter although it doesn't convert from a store-supported type; You might want to check your annotation setup at the converter implementation
+2025-12-27 14:55:45.249  INFO 78902 --- [localhost:27017] org.mongodb.driver.cluster               : Exception in monitor thread while connecting to server localhost:27017
+
+com.mongodb.MongoSocketOpenException: Exception opening socket
+	at com.mongodb.internal.connection.SocketStream.open(SocketStream.java:70) ~[mongodb-driver-core-4.6.1.jar:na]
+	at com.mongodb.internal.connection.InternalStreamConnection.open(InternalStreamConnection.java:180) ~[mongodb-driver-core-4.6.1.jar:na]
+	at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitorRunnable.lookupServerDescription(DefaultServerMonitor.java:193) ~[mongodb-driver-core-4.6.1.jar:na]
+	at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitorRunnable.run(DefaultServerMonitor.java:157) ~[mongodb-driver-core-4.6.1.jar:na]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+Caused by: java.net.ConnectException: Connection refused (Connection refused)
+	at java.base/java.net.PlainSocketImpl.socketConnect(Native Method) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:412) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:255) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:237) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:392) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:609) ~[na:na]
+	at com.mongodb.internal.connection.SocketStreamHelper.initialize(SocketStreamHelper.java:107) ~[mongodb-driver-core-4.6.1.jar:na]
+	at com.mongodb.internal.connection.SocketStream.initializeSocket(SocketStream.java:79) ~[mongodb-driver-core-4.6.1.jar:na]
+	at com.mongodb.internal.connection.SocketStream.open(SocketStream.java:65) ~[mongodb-driver-core-4.6.1.jar:na]
+	... 4 common frames omitted
+
+2025-12-27 14:55:45.287  WARN 78902 --- [           main] o.s.data.convert.CustomConversions       : Registering converter from class java.time.LocalDateTime to class org.joda.time.LocalDateTime as reading converter although it doesn't convert from a store-supported type; You might want to check your annotation setup at the converter implementation
+2025-12-27 14:55:45.422  INFO 78902 --- [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-12-27 14:55:45.445  WARN 78902 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-12-27 14:55:45.460  INFO 78902 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 60540 (http) with context path ''
+2025-12-27 14:55:45.460  INFO 78902 --- [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 60540
+2025-12-27 14:55:45.461  INFO 78902 --- [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-12-27 14:55:45.488  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-12-27 14:55:45.489  INFO 78902 --- [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-27 14:55:45.496  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-12-27 14:55:45.496  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-12-27 14:55:45.496  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-12-27 14:55:45.496  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-12-27 14:55:45.496  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-12-27 14:55:45.496  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-12-27 14:55:45.496  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-12-27 14:55:45.632  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-12-27 14:55:45.633  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-12-27 14:55:45.633  INFO 78902 --- [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-12-27 14:55:45.635  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1766827545635 with initial instances count: 0
+2025-12-27 14:55:45.635  INFO 78902 --- [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application PRODUCT-SERVICES with eureka with status UP
+2025-12-27 14:55:45.635  INFO 78902 --- [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1766827545635, current=UP, previous=STARTING]
+2025-12-27 14:55:45.636  INFO 78902 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUCT-SERVICES/192.168.1.12:product-services:0: registering service...
+2025-12-27 14:55:45.643  INFO 78902 --- [           main] c.b.p.ProductServicesApplication         : Started ProductServicesApplication in 1.013 seconds (JVM running for 1.157)
+2025-12-27 14:55:45.668  INFO 78902 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUCT-SERVICES/192.168.1.12:product-services:0 - registration status: 204
+2025-12-27 14:56:15.634  INFO 78902 --- [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-12-27 14:56:15.634  INFO 78902 --- [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-12-27 14:56:15.634  INFO 78902 --- [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-12-27 14:56:15.634  INFO 78902 --- [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-12-27 14:56:15.634  INFO 78902 --- [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-12-27 14:56:15.634  INFO 78902 --- [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-12-27 14:56:15.634  INFO 78902 --- [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-12-27 14:56:15.644  INFO 78902 --- [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
